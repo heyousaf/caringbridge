@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CaringBridge Inc. — Premier Assisted Living in Anaheim, CA</title>
+<meta name="description" content="CaringBridge Inc. is a licensed assisted living facility in Anaheim, California, providing compassionate senior care, 24/7 support, and a warm, dignified home for your loved ones." />
+<meta name="keywords" content="assisted living Anaheim, senior care California, CaringBridge, memory care, elderly care Anaheim, residential care facility" />
+<meta name="author" content="CaringBridge Inc." />
+<meta property="og:title" content="CaringBridge Inc. — Premier Assisted Living in Anaheim, CA" />
+<meta property="og:description" content="Compassionate, dignified assisted living care in the heart of Anaheim. Family-owned. Licensed. Trusted." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root{
+    --gold:#c9a35c;
+    --gold-2:#e6c98a;
+    --ink:#0e1420;
+    --ink-2:#1a2233;
+    --cream:#faf7f1;
+    --muted:#6b7280;
+  }
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;background:var(--cream);color:var(--ink);}
+  h1,h2,h3,h4,.serif{font-family:'Cormorant Garamond',serif; letter-spacing:.2px}
+  .gold{color:var(--gold)}
+  .bg-ink{background:var(--ink)}
+  .bg-cream{background:var(--cream)}
+  .btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#1a1408;font-weight:600;transition:.3s all;box-shadow:0 10px 30px -10px rgba(201,163,92,.6)}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 18px 40px -12px rgba(201,163,92,.8)}
+  .btn-outline{border:1.5px solid var(--gold);color:var(--gold);transition:.3s}
+  .btn-outline:hover{background:var(--gold);color:#1a1408}
+  .link-gold::after{content:"";display:block;width:0;height:1px;background:var(--gold);transition:.3s}
+  .link-gold:hover::after{width:100%}
+  .divider{width:60px;height:2px;background:linear-gradient(90deg,var(--gold),transparent)}
+  .glass{backdrop-filter:blur(14px);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12)}
+  .hero{background:
+    linear-gradient(rgba(14,20,32,.72),rgba(14,20,32,.85)),
+    url('https://images.unsplash.com/photo-1595079803095-2c2c9c8c0ba0?auto=format&fit=crop&w=2000&q=80') center/cover no-repeat;
+  }
+  .section-title-eyebrow{letter-spacing:.35em;font-size:12px;font-weight:600;color:var(--gold);text-transform:uppercase}
+  .card{background:#fff;border-radius:18px;box-shadow:0 20px 50px -30px rgba(14,20,32,.25);transition:.4s}
+  .card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -25px rgba(14,20,32,.35)}
+  .fade-up{opacity:0;transform:translateY(30px);transition:all .9s cubic-bezier(.2,.7,.2,1)}
+  .fade-up.on{opacity:1;transform:none}
+  .marquee{display:flex;gap:60px;animation:scroll 30s linear infinite;white-space:nowrap}
+  @keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+  .star{color:#f5b301}
+  .gallery img{transition:.6s ease}
+  .gallery a:hover img{transform:scale(1.06)}
+  details[open] summary .plus{transform:rotate(45deg)}
+  .plus{transition:.3s}
+  .nav-scrolled{background:rgba(14,20,32,.92);backdrop-filter:blur(12px);box-shadow:0 6px 24px -12px rgba(0,0,0,.4)}
+  ::selection{background:var(--gold);color:#1a1408}
+  .whatsapp-fab{position:fixed;bottom:24px;right:24px;z-index:60;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 15px 30px -8px rgba(37,211,102,.55);animation:pulse 2.4s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 22px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+</style>
+</head>
+<body class="antialiased">
+
+<!-- NAV -->
+<header id="nav" class="fixed top-0 inset-x-0 z-50 transition-all">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between text-white">
+    <a href="#home" class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-full flex items-center justify-center" style="background:linear-gradient(135deg,var(--gold),var(--gold-2))">
+        <span class="serif text-xl font-bold" style="color:#1a1408">C</span>
+      </div>
+      <div>
+        <div class="serif text-xl font-semibold leading-none">CaringBridge</div>
+        <div class="text-[10px] tracking-[.3em] gold">ASSISTED LIVING</div>
+      </div>
+    </a>
+    <nav class="hidden lg:flex items-center gap-9 text-sm font-medium">
+      <a href="#home" class="link-gold">Home</a>
+      <a href="#about" class="link-gold">About</a>
+      <a href="#services" class="link-gold">Services</a>
+      <a href="#gallery" class="link-gold">Gallery</a>
+      <a href="#reviews" class="link-gold">Reviews</a>
+      <a href="#faq" class="link-gold">FAQ</a>
+      <a href="#contact" class="link-gold">Contact</a>
+    </nav>
+    <a href="tel:+17148335589" class="hidden md:inline-flex btn-gold px-5 py-2.5 rounded-full text-sm">Call (714) 833-5589</a>
+    <button id="menuBtn" class="lg:hidden text-white text-2xl">☰</button>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden bg-ink text-white px-6 pb-6">
+    <div class="flex flex-col gap-4 text-sm">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
+      <a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero min-h-screen flex items-center text-white pt-24">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-7 fade-up">
+      <div class="section-title-eyebrow mb-5">Licensed Assisted Living • Anaheim, California</div>
+      <h1 class="serif text-5xl md:text-7xl font-semibold leading-[1.05]">
+        A Warm Home Where <span class="gold italic">Dignity</span><br/> Meets Compassionate Care.
+      </h1>
+      <p class="mt-6 text-lg text-white/80 max-w-xl">
+        At CaringBridge Inc., we blend the comfort of home with the excellence of professional senior care — creating a safe, joyful, and dignified environment your loved ones will cherish.
+      </p>
+      <div class="mt-9 flex flex-wrap gap-4">
+        <a href="#contact" class="btn-gold px-8 py-4 rounded-full text-sm tracking-wide">Schedule a Tour</a>
+        <a href="#services" class="btn-outline px-8 py-4 rounded-full text-sm tracking-wide">Explore Our Care</a>
+      </div>
+      <div class="mt-12 flex flex-wrap items-center gap-8 text-sm text-white/75">
+        <div class="flex items-center gap-2"><span class="star text-lg">★★★★★</span> 4.9 Family Rating</div>
+        <div>Licensed CA RCFE</div>
+        <div>Est. Family-Owned Care</div>
+      </div>
+    </div>
+    <div class="lg:col-span-5 fade-up">
+      <div class="glass rounded-3xl p-8">
+        <h3 class="serif text-2xl mb-1">Request a Private Tour</h3>
+        <p class="text-sm text-white/70 mb-5">We'll respond within one business day.</p>
+        <form onsubmit="return sendMail(event,'tour')" class="space-y-3">
+          <input required name="name" placeholder="Your Name" class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm placeholder-white/60 focus:outline-none focus:border-[color:var(--gold)]"/>
+          <input required name="phone" placeholder="Phone Number" class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm placeholder-white/60 focus:outline-none focus:border-[color:var(--gold)]"/>
+          <input required type="email" name="email" placeholder="Email Address" class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm placeholder-white/60 focus:outline-none focus:border-[color:var(--gold)]"/>
+          <textarea name="msg" rows="3" placeholder="Tell us about your loved one..." class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm placeholder-white/60 focus:outline-none focus:border-[color:var(--gold)]"></textarea>
+          <button class="btn-gold w-full py-3 rounded-lg text-sm">Book My Visit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<section class="bg-ink text-white/70 py-6 border-y border-white/10 overflow-hidden">
+  <div class="marquee text-xs tracking-[.35em] uppercase">
+    <span>★ Licensed Assisted Living Facility</span><span>★ 24/7 Certified Caregivers</span>
+    <span>★ Family-Owned & Operated</span><span>★ Anaheim, California</span>
+    <span>★ Personalized Care Plans</span><span>★ Medication Management</span>
+    <span>★ Licensed Assisted Living Facility</span><span>★ 24/7 Certified Caregivers</span>
+    <span>★ Family-Owned & Operated</span><span>★ Anaheim, California</span>
+    <span>★ Personalized Care Plans</span><span>★ Medication Management</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-28">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+    <div class="fade-up relative">
+      <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80" class="rounded-3xl shadow-2xl w-full" alt="Compassionate caregiver with senior resident">
+      <div class="absolute -bottom-8 -right-4 md:-right-8 bg-white rounded-2xl p-6 shadow-xl w-56">
+        <div class="serif text-4xl gold font-semibold">15+</div>
+        <div class="text-xs uppercase tracking-widest text-gray-500 mt-1">Years of Combined<br/>Care Experience</div>
+      </div>
+    </div>
+    <div class="fade-up">
+      <div class="section-title-eyebrow mb-4">About CaringBridge</div>
+      <h2 class="serif text-4xl md:text-5xl font-semibold leading-tight">A Home Built on <span class="gold italic">Love</span>, Respect &amp; Trust.</h2>
+      <div class="divider my-6"></div>
+      <p class="text-gray-600 leading-relaxed">
+        CaringBridge Inc. is a licensed assisted living residence in Anaheim, California, thoughtfully designed to feel like home. Under the leadership of Licensee <strong>Cristina Stan</strong>, our team delivers personalized, round-the-clock care to seniors who deserve to age with grace, comfort, and companionship.
+      </p>
+      <p class="text-gray-600 leading-relaxed mt-4">
+        From nourishing home-cooked meals and medication management to social activities and memory support, every detail is designed around the well-being of our residents.
+      </p>
+      <div class="grid grid-cols-2 gap-6 mt-8">
+        <div><div class="serif text-3xl gold">24/7</div><div class="text-sm text-gray-500">On-site Caregivers</div></div>
+        <div><div class="serif text-3xl gold">100%</div><div class="text-sm text-gray-500">Personalized Care</div></div>
+        <div><div class="serif text-3xl gold">A+</div><div class="text-sm text-gray-500">Family Satisfaction</div></div>
+        <div><div class="serif text-3xl gold">CA</div><div class="text-sm text-gray-500">State Licensed</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto fade-up">
+      <div class="section-title-eyebrow">Our Services</div>
+      <h2 class="serif text-4xl md:text-5xl mt-3 font-semibold">Comprehensive Care, <span class="gold italic">Tailored to Every Resident</span></h2>
+      <div class="divider mx-auto my-6"></div>
+      <p class="text-gray-600">A full spectrum of assisted living services designed to promote independence, health, and happiness.</p>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+      <!-- cards -->
+      <div class="card p-8 fade-up">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-6" style="background:rgba(201,163,92,.12)"><span class="text-2xl">🩺</span></div>
+        <h3 class="serif text-2xl font-semibold">Personalized Care Plans</h3>
+        <p class="text-gray-600 mt-3 text-sm leading-relaxed">Individually tailored care plans built around each resident's medical, emotional, and lifestyle needs.</p>
+      </div>
+      <div class="card p-8 fade-up">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-6" style="background:rgba(201,163,92,.12)"><span class="text-2xl">💊</span></div>
+        <h3 class="serif text-2xl font-semibold">Medication Management</h3>
+        <p class="text-gray-600 mt-3 text-sm leading-relaxed">Safe, accurate, and timely medication administration by trained, compassionate staff.</p>
+      </div>
+      <div class="card p-8 fade-up">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-6" style="background:rgba(201,163,92,.12)"><span class="text-2xl">🍽️</span></div>
+        <h3 class="serif text-2xl font-semibold">Chef-Style Dining</h3>
+        <p class="text-gray-600 mt-3 text-sm leading-relaxed">Home-cooked, nutritious meals prepared daily with dietary preferences in mind.</p>
+      </div>
+      <div class="card p-8 fade-up">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-6" style="background:rgba(201,163,92,.12)"><span class="text-2xl">🧠</span></div>
+        <h3 class="serif text-2xl font-semibold">Memory Care Support</h3>
+        <p class="text-gray-600 mt-3 text-sm leading-relaxed">Gentle, structured care and cognitive engagement for residents with memory challenges.</p>
+      </div>
+      <div class="card p-8 fade-up">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-6" style="background:rgba(201,163,92,.12)"><span class="text-2xl">🌿</span></div>
+        <h3 class="serif text-2xl font-semibold">Wellness &amp; Activities</h3>
+        <p class="text-gray-600 mt-3 text-sm leading-relaxed">Daily social, creative, and physical activities designed to nurture body and mind.</p>
+      </div>
+      <div class="card p-8 fade-up">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-6" style="background:rgba(201,163,92,.12)"><span class="text-2xl">🛏️</span></div>
+        <h3 class="serif text-2xl font-semibold">24/7 Assisted Living</h3>
+        <p class="text-gray-600 mt-3 text-sm leading-relaxed">Round-the-clock support with bathing, dressing, mobility, and daily living tasks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="py-28">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto fade-up">
+      <div class="section-title-eyebrow">Inside Our Home</div>
+      <h2 class="serif text-4xl md:text-5xl mt-3 font-semibold">A Peaceful, <span class="gold italic">Beautifully Cared-For</span> Environment</h2>
+      <div class="divider mx-auto my-6"></div>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5 mt-14 gallery">
+      <a class="rounded-2xl overflow-hidden md:row-span-2"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Cozy resident living room"></a>
+      <a class="rounded-2xl overflow-hidden"><img class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=80" alt="Comfortable bedroom"></a>
+      <a class="rounded-2xl overflow-hidden"><img class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1559629259-7dfd6b9d6dc4?auto=format&fit=crop&w=900&q=80" alt="Caregiver assisting resident"></a>
+      <a class="rounded-2xl overflow-hidden"><img class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=900&q=80" alt="Dining area"></a>
+      <a class="rounded-2xl overflow-hidden"><img class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1580281657527-47f249e8f4df?auto=format&fit=crop&w=900&q=80" alt="Garden and outdoor space"></a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="py-28 bg-ink text-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid lg:grid-cols-3 gap-14 items-start">
+      <div class="fade-up">
+        <div class="section-title-eyebrow">Family Testimonials</div>
+        <h2 class="serif text-4xl md:text-5xl mt-3 font-semibold leading-tight">Loved &amp; <span class="gold italic">Trusted by Families</span></h2>
+        <div class="divider my-6"></div>
+        <div class="flex items-center gap-3">
+          <div class="star text-2xl">★★★★★</div>
+          <div class="text-lg font-semibold">4.9 / 5.0</div>
+        </div>
+        <p class="text-white/70 mt-2 text-sm">Based on family &amp; community reviews</p>
+        <a href="#leaveReview" class="btn-gold inline-block px-6 py-3 rounded-full text-sm mt-8">Leave a Review</a>
+      </div>
+      <div class="lg:col-span-2 grid md:grid-cols-2 gap-6">
+        <div class="glass p-7 rounded-2xl fade-up">
+          <div class="star mb-3">★★★★★</div>
+          <p class="text-white/85 italic">"Cristina and her team treated my mother like family. She's happier here than she's been in years — the care, the meals, the warmth. Truly a blessing."</p>
+          <div class="mt-4 text-sm text-white/70">— Maria G., Daughter of Resident</div>
+        </div>
+        <div class="glass p-7 rounded-2xl fade-up">
+          <div class="star mb-3">★★★★★</div>
+          <p class="text-white/85 italic">"The home is spotless, the staff is attentive 24/7, and the atmosphere feels genuinely loving. We had toured many facilities — none compared."</p>
+          <div class="mt-4 text-sm text-white/70">— Daniel R., Son</div>
+        </div>
+        <div class="glass p-7 rounded-2xl fade-up">
+          <div class="star mb-3">★★★★★</div>
+          <p class="text-white/85 italic">"CaringBridge gave my father dignity in his later years. The personalized care plan made a world of difference. Highly recommend to any family."</p>
+          <div class="mt-4 text-sm text-white/70">— Jennifer P., Anaheim, CA</div>
+        </div>
+        <div class="glass p-7 rounded-2xl fade-up">
+          <div class="star mb-3">★★★★★</div>
+          <p class="text-white/85 italic">"Cristina is professional, compassionate, and always responsive. The residents genuinely love being here. A rare find in senior care."</p>
+          <div class="mt-4 text-sm text-white/70">— Rev. Thomas H., Family Friend</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Leave Review -->
+    <div id="leaveReview" class="mt-20 glass p-10 rounded-3xl max-w-3xl mx-auto fade-up">
+      <h3 class="serif text-3xl">Share Your Experience</h3>
+      <p class="text-white/70 text-sm mt-2">Your feedback helps other families make confident care decisions.</p>
+      <form onsubmit="return sendMail(event,'review')" class="grid md:grid-cols-2 gap-4 mt-6">
+        <input required name="name" placeholder="Your Name" class="bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm placeholder-white/60 focus:outline-none focus:border-[color:var(--gold)]"/>
+        <input required type="email" name="email" placeholder="Email" class="bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm placeholder-white/60 focus:outline-none focus:border-[color:var(--gold)]"/>
+        <select required name="rating" class="md:col-span-2 bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[color:var(--gold)]">
+          <option value="" class="text-black">Select Rating</option>
+          <option class="text-black">★★★★★ Excellent</option>
+          <option class="text-black">★★★★ Great</option>
+          <option class="text-black">★★★ Good</option>
+          <option class="text-black">★★ Fair</option>
+          <option class="text-black">★ Poor</option>
+        </select>
+        <textarea required name="msg" rows="4" placeholder="Write your review..." class="md:col-span-2 bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-sm placeholder-white/60 focus:outline-none focus:border-[color:var(--gold)]"></textarea>
+        <button class="md:col-span-2 btn-gold py-3 rounded-lg text-sm">Submit Review</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-24" style="background:linear-gradient(135deg,#c9a35c,#e6c98a)">
+  <div class="max-w-5xl mx-auto px-6 text-center">
+    <h2 class="serif text-4xl md:text-5xl font-semibold" style="color:#1a1408">Let's Bring Your Loved One Home.</h2>
+    <p class="mt-4 max-w-2xl mx-auto" style="color:#3a2c10">Schedule a private tour of CaringBridge and see the difference true, family-style care makes.</p>
+    <div class="mt-8 flex flex-wrap gap-4 justify-center">
+      <a href="tel:+17148335589" class="bg-ink text-white px-8 py-4 rounded-full text-sm font-semibold hover:bg-black">📞 Call (714) 833-5589</a>
+      <a href="#contact" class="bg-white text-ink px-8 py-4 rounded-full text-sm font-semibold hover:bg-white/90">Schedule a Tour</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-28 bg-white">
+  <div class="max-w-4xl mx-auto px-6">
+    <div class="text-center fade-up">
+      <div class="section-title-eyebrow">Frequently Asked Questions</div>
+      <h2 class="serif text-4xl md:text-5xl mt-3 font-semibold">Answers for <span class="gold italic">Peace of Mind</span></h2>
+      <div class="divider mx-auto my-6"></div>
+    </div>
+    <div class="mt-12 space-y-4">
+      <details class="group border border-gray-200 rounded-xl p-6 open:shadow-md">
+        <summary class="flex justify-between items-center cursor-pointer serif text-xl">What type of care does CaringBridge provide?<span class="plus gold text-2xl">+</span></summary>
+        <p class="text-gray-600 mt-3 text-sm">We are a licensed California RCFE assisted living facility offering 24/7 personal care, medication management, meals, and companionship for seniors.</p>
+      </details>
+      <details class="group border border-gray-200 rounded-xl p-6 open:shadow-md">
+        <summary class="flex justify-between items-center cursor-pointer serif text-xl">Where are you located?<span class="plus gold text-2xl">+</span></summary>
+        <p class="text-gray-600 mt-3 text-sm">2421 E Powhatan Ave, Anaheim, CA 92806. We welcome family visits and scheduled tours.</p>
+      </details>
+      <details class="group border border-gray-200 rounded-xl p-6 open:shadow-md">
+        <summary class="flex justify-between items-center cursor-pointer serif text-xl">Can I tour the facility before deciding?<span class="plus gold text-2xl">+</span></summary>
+        <p class="text-gray-600 mt-3 text-sm">Absolutely. We encourage private tours so families can meet our team and see our home firsthand. Book above or call us anytime.</p>
+      </details>
+      <details class="group border border-gray-200 rounded-xl p-6 open:shadow-md">
+        <summary class="flex justify-between items-center cursor-pointer serif text-xl">Do you accept residents with memory care needs?<span class="plus gold text-2xl">+</span></summary>
+        <p class="text-gray-600 mt-3 text-sm">Yes. We offer structured, gentle care and cognitive engagement suitable for residents with early to moderate memory concerns.</p>
+      </details>
+      <details class="group border border-gray-200 rounded-xl p-6 open:shadow-md">
+        <summary class="flex justify-between items-center cursor-pointer serif text-xl">Who is the licensed operator?<span class="plus gold text-2xl">+</span></summary>
+        <p class="text-gray-600 mt-3 text-sm">CaringBridge is operated under Licensee Cristina Stan, an authorized official committed to compassionate, transparent, family-centered care.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-28 bg-cream">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-14">
+    <div class="fade-up">
+      <div class="section-title-eyebrow">Contact Us</div>
+      <h2 class="serif text-4xl md:text-5xl mt-3 font-semibold">Let's Talk About <span class="gold italic">Your Family's Needs</span></h2>
+      <div class="divider my-6"></div>
+      <p class="text-gray-600">Reach out for tours, availability, or to speak with our care team. We're honored to help you find the right home.</p>
+
+      <div class="mt-8 space-y-5">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background:rgba(201,163,92,.15)">📍</div>
+          <div>
+            <div class="font-semibold">Our Location</div>
+            <div class="text-gray-600 text-sm">2421 E Powhatan Ave, Anaheim, CA 92806-4233</div>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background:rgba(201,163,92,.15)">📞</div>
+          <div>
+            <div class="font-semibold">Phone</div>
+            <a href="tel:+17148335589" class="text-gray-600 text-sm hover:text-[color:var(--gold)]">(714) 833-5589</a>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background:rgba(201,163,92,.15)">✉️</div>
+          <div>
+            <div class="font-semibold">Email</div>
+            <a href="mailto:info@caringbridgecare.com" class="text-gray-600 text-sm hover:text-[color:var(--gold)]">info@caringbridgecare.com</a>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background:rgba(201,163,92,.15)">💬</div>
+          <div>
+            <div class="font-semibold">WhatsApp</div>
+            <a href="https://wa.me/17148335589" target="_blank" class="text-gray-600 text-sm hover:text-[color:var(--gold)]">Chat with us instantly</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 rounded-2xl overflow-hidden shadow-xl">
+        <iframe src="https://www.google.com/maps?q=2421+E+Powhatan+Ave,+Anaheim,+CA+92806&output=embed" width="100%" height="280" style="border:0" loading="lazy"></iframe>
+      </div>
+    </div>
+
+    <div class="fade-up">
+      <div class="bg-white p-10 rounded-3xl shadow-xl">
+        <h3 class="serif text-3xl">Send Us a Message</h3>
+        <p class="text-gray-500 text-sm mt-1">We'll get back to you shortly.</p>
+        <form onsubmit="return sendMail(event,'contact')" class="mt-6 space-y-4">
+          <div class="grid md:grid-cols-2 gap-4">
+            <input required name="name" placeholder="Full Name" class="border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[color:var(--gold)]"/>
+            <input required name="phone" placeholder="Phone" class="border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[color:var(--gold)]"/>
+          </div>
+          <input required type="email" name="email" placeholder="Email Address" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[color:var(--gold)]"/>
+          <input name="subject" placeholder="Subject" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[color:var(--gold)]"/>
+          <textarea required name="msg" rows="5" placeholder="How can we help?" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[color:var(--gold)]"></textarea>
+          <button class="btn-gold w-full py-3.5 rounded-lg text-sm">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-ink text-white/70 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10">
+    <div>
+      <div class="flex items-center gap-3 mb-5">
+        <div class="w-10 h-10 rounded-full flex items-center justify-center" style="background:linear-gradient(135deg,var(--gold),var(--gold-2))"><span class="serif text-xl font-bold" style="color:#1a1408">C</span></div>
+        <div class="serif text-xl text-white">CaringBridge Inc.</div>
+      </div>
+      <p class="text-sm">Licensed assisted living in Anaheim, California — where every resident is cared for like family.</p>
+    </div>
+    <div>
+      <h4 class="text-white serif text-lg mb-4">Explore</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#about" class="hover:text-white">About</a></li>
+        <li><a href="#services" class="hover:text-white">Services</a></li>
+        <li><a href="#gallery" class="hover:text-white">Gallery</a></li>
+        <li><a href="#reviews" class="hover:text-white">Reviews</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white serif text-lg mb-4">Contact</h4>
+      <ul class="space-y-2 text-sm">
+        <li>2421 E Powhatan Ave</li>
+        <li>Anaheim, CA 92806</li>
+        <li><a href="tel:+17148335589" class="hover:text-white">(714) 833-5589</a></li>
+        <li><a href="mailto:info@caringbridgecare.com" class="hover:text-white">info@caringbridgecare.com</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white serif text-lg mb-4">Newsletter</h4>
+      <p class="text-sm mb-3">Care tips &amp; family resources monthly.</p>
+      <form onsubmit="return sendMail(event,'newsletter')" class="flex">
+        <input required type="email" name="email" placeholder="Your email" class="flex-1 bg-white/10 border border-white/20 rounded-l-lg px-3 py-2 text-sm placeholder-white/50 focus:outline-none"/>
+        <button class="btn-gold px-4 rounded-r-lg text-sm">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-white/10 flex flex-wrap justify-between text-xs">
+    <div>© <span id="yr"></span> CaringBridge Inc. All rights reserved.</div>
+    <div>Licensed Assisted Living Facility • Anaheim, CA</div>
+  </div>
+</footer>
+
+<a class="whatsapp-fab" href="https://wa.me/17148335589" target="_blank" aria-label="WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.94 11.94 0 0 0 12.06 0C5.5 0 .17 5.33.17 11.9c0 2.1.55 4.14 1.6 5.94L0 24l6.33-1.66a11.9 11.9 0 0 0 5.72 1.46h.01c6.56 0 11.89-5.33 11.89-11.9a11.84 11.84 0 0 0-3.43-8.42zM12.06 21.3h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.75.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.52-5.25c0-5.46 4.44-9.9 9.9-9.9 2.65 0 5.14 1.03 7.01 2.9a9.83 9.83 0 0 1 2.9 7.01c0 5.46-4.44 9.9-9.88 9.9zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15s-.77.97-.94 1.17c-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47a8.9 8.9 0 0 1-1.64-2.04c-.17-.3 0-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.8.37s-1.05 1.02-1.05 2.5 1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.55.72.31 1.28.49 1.71.63.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg>
+</a>
+
+<script>
+  // Nav scroll
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll',()=>{ nav.classList.toggle('nav-scrolled', window.scrollY>40) });
+  // Mobile menu
+  document.getElementById('menuBtn').addEventListener('click',()=>{document.getElementById('mobileMenu').classList.toggle('hidden')});
+  // Fade up observer
+  const io = new IntersectionObserver(entries=>entries.forEach(e=>e.isIntersecting && e.target.classList.add('on')),{threshold:.15});
+  document.querySelectorAll('.fade-up').forEach(el=>io.observe(el));
+  // Year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  // Mailto handler
+  function sendMail(e,type){
+    e.preventDefault();
+    const f = e.target;
+    const data = Object.fromEntries(new FormData(f).entries());
+    const subj = {
+      tour:'Tour Request — CaringBridge',
+      contact: data.subject || 'Website Inquiry — CaringBridge',
+      review: `New Review (${data.rating||''}) — CaringBridge`,
+      newsletter: 'Newsletter Signup — CaringBridge'
+    }[type] || 'CaringBridge Inquiry';
+    const body = Object.entries(data).map(([k,v])=>`${k.toUpperCase()}: ${v}`).join('%0D%0A');
+    window.location.href = `mailto:info@caringbridgecare.com?subject=${encodeURIComponent(subj)}&body=${body}`;
+    return false;
+  }
+</script>
+</body>
+</html>
